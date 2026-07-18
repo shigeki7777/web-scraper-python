@@ -1,3 +1,5 @@
+> **ARCHIVED** — this repository is a historical case-study project and is no longer actively maintained. SaSame's current work is the [SaSame MCP Factory](https://srl-sasame.com) (see [sasame-mcp-observatory](https://github.com/shigeki7777/sasame-mcp-observatory)).
+
 # Web scraping → structured data — case study
 
 **Problem.** A website has data you need — products, listings, prices, contacts — but offers no export or API.
